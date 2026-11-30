@@ -1,12 +1,9 @@
-telebot
 pyTelegramBotAPI
 pyautogui
 opencv-python
 simplejson
 pywin32
 numpy
-pyaudio
-wave
 pyttsx3
 pycryptodomex
 pynput
